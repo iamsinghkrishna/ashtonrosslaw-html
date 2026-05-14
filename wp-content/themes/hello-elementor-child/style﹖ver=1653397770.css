@@ -1,0 +1,395 @@
+/*
+Theme Name: Hello Elementor Child
+Theme URI: https://elementor.com/hello-theme/?utm_source=wp-themes&utm_campaign=theme-uri&utm_medium=wp-dash
+Template: hello-elementor
+Author: Elementor Team
+Author URI: https://elementor.com/?utm_source=wp-themes&utm_campaign=author-uri&utm_medium=wp-dash
+Description: Hello Elementor is a lightweight and minimalist WordPress theme that was built specifically to work seamlessly with the Elementor site builder plugin. The theme is free, open-source, and designed for users who want a flexible, easy-to-use, and customizable website. The theme, which is optimized for performance, provides a solid foundation for users to build their own unique designs using the Elementor drag-and-drop site builder. Its simplicity and flexibility make it a great choice for both beginners and experienced Web Creators.
+Tags: accessibility-ready,flexible-header,custom-colors,custom-menu,custom-logo,featured-images,rtl-language-support,threaded-comments,translation-ready
+Version: 3.1.1.1727083007
+Updated: 2024-09-23 09:16:47
+
+*/
+
+/*---home css start---*/
+body, html{
+  overflow-x: hidden;
+  }
+  .page-id-219 .elementor-location-header:not(.sticky) .header-main-wrapper {
+    background: transparent !important;
+}
+.elementor-location-header {
+    transition: all 0.5s ease;
+}
+.page-id-219 .elementor-location-header {
+    position: absolute !important;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 999;
+    transition: all 0.5s ease;
+}
+.elementor-location-header.sticky {
+    position: fixed !important;
+    top: 0;
+    left: 0;
+    right: 0;
+     z-index: 999;
+     transition: all 0.5s ease;
+}
+.page-id-219 .elementor-location-header.sticky .language-menu {
+    background: #0c1d35;
+}
+.banner-section > .elementor-container.elementor-column-gap-default {
+    flex-wrap: wrap;
+}
+.banner-section > .elementor-container.elementor-column-gap-default > .elementor-column.elementor-col-50 {
+    width: 100% !important;
+}
+.banner-slider span.elementor-icon-list-text {
+    width: 100%;
+}
+.search-box .dropdown-icon img {
+    width: 20px !important;
+}
+.widget-col {
+    max-width: 1535px !important;
+    margin: 0 auto;
+}
+.counter-boxes {
+    max-width: 880px;
+}
+  .banner-widgets .elementor-container.elementor-column-gap-default {
+    margin: 0;
+}
+.counter-boxes .elementor-widget-wrap.elementor-element-populated {
+    justify-content: start !important;
+    grid-gap: 15px;
+    display: flex !important;
+    flex-wrap: nowrap;
+}
+  .search-box {
+    display: flex;
+    align-items: center;
+    background-color: #023B71;
+    overflow: hidden;
+    max-width: 440px;
+    height: 50px;
+}
+       .search-box input {
+    flex-grow: 1;
+    padding: 14px;
+     height: 50px;
+    font-size: 16px;
+    border: none;
+    outline: none;
+    color: #F0F0F0;
+    background-color: #023B71;
+    border-radius: 0;
+}
+
+        .search-box input::placeholder {
+            color: #E0E0E0;
+        }
+
+       .search-box .dropdown-icon {
+    cursor: pointer;
+    color: #fff;
+    width: 65px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+       .search-box .search-icon {
+    background-color: #0198D7;
+    padding: 10px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 78px;
+    height: 50px;
+    position: relative;
+}
+.search-box .search-icon button#searchButton {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+        .search-box .search-icon:hover {
+            background-color: #008FC9;
+        }
+
+        .hfe-search-button-wrapper .dropdown {
+            position: relative;
+            height: 0px;
+            display: none;
+            opacity: 0;
+            width: 100%;
+            transition: .5s all ease;
+        }
+
+        .hfe-search-button-wrapper .dropdown.show {
+            height: 100%;
+            display: block;
+            opacity: 1;
+        }
+
+         #dropdownList div {
+            padding: 10px 16px;
+    cursor: pointer;
+    color: #fff;
+    border-top: 1px solid #000;
+    font-size: 16px;
+        }
+.hfe-search-button-wrapper {
+    position: relative;
+}
+div#dropdownList {
+    max-width: 378px;
+    background: #023B71;
+    position: absolute;
+    top: 50px;
+    left: 0;
+    min-height: 282px;
+    overflow-y: scroll;
+   /* max-height: 282px;*/
+    scrollbar-width: thin;
+    scrollbar-color: #0198D7 #000000;   
+}
+#dropdownList::-webkit-scrollbar-thumb {
+    background-color: #888;
+    border-radius: 10px;
+}
+
+#dropdownList::-webkit-scrollbar-track {
+    background-color: #f1f1f1;
+    border-radius: 10px;
+}
+
+        .search-box .dropdown div:hover {
+            background-color: #f1f1f1;
+        }
+        .testimonial-wrap .elementor-testimonial__image img {
+    width: 100% !important;
+}
+.service-post .elementor-post__card{
+  overflow: hidden;
+}
+.service-post .elementor-post__card, 
+.service-post .elementor-post__card h3.elementor-post__title{
+  transition: .5s all ease;
+}
+.service-post .elementor-post__card{
+     border-right: 5px solid #023B71 !important;
+}
+.service-post .elementor-post__card:hover {
+    border-right-color: #91dce0 !important;
+    background-color: #0f1d36 !important;
+}
+.service-post .elementor-post__card:hover h3.elementor-post__title{
+  margin-left: 15px;
+}
+.contact-form label {
+    color: #fff !important;
+    font-weight: 400 !important;
+    margin-bottom: 5px !important;
+    font-size: 16px !important;
+}
+.form-wrap .elementor-container.elementor-column-gap-default {
+    margin: 0 0 0 auto;
+}
+.contact-form input {
+    background: #023B71 !important;
+    border-color: #023B71 !important;
+    height: 50px !important;
+    padding: 10px 15px !important;
+    color: #fff !important;
+}
+.contact-form .forminator-button-submit {
+    font-size: 16px !important;
+    letter-spacing: 1.6px !important;
+    min-width: 152px !important;
+    height: 50px !important;
+}
+.contact-form label span.forminator-required {
+    display: none;
+}
+.service-post h3.elementor-post__title {
+   position: relative;
+   padding-left: 40px;
+}
+.service-post h3.elementor-post__title:before {
+    position: absolute;
+    content: '';
+    top: 5px;
+    left: 0;
+    width: 16px;
+    height: 25px;
+    background: url(../../uploads/2024/09/Union.svg) center/ contain no-repeat !important;
+}
+.service-post .elementor-post__card:hover h3.elementor-post__title:before{
+  filter: invert(92%) sepia(100%) saturate(5075%) hue-rotate(166deg) brightness(90%) contrast(94%);
+}
+.service-post a.elementor-post__read-more {
+    margin: 0 0 0 auto;
+    display: block !important;
+    width: fit-content;
+    padding-right: 25px;
+    background: url(../../uploads/2024/09/Icon.svg) center right/ 18px no-repeat;
+}
+.service-post h3.elementor-post__title {
+    min-height: 68px;
+}
+.counter-boxes h3.elementor-icon-box-title {
+    margin-top: 0;
+}
+.banner-image img {
+    margin: 0 auto !important;
+}
+.service-post .elementor-grid {
+    display: flex;
+    flex-wrap: wrap;
+}
+.service-post article.elementor-post.elementor-grid-item {
+    width: calc(33.33% - 54px);
+    position: relative;
+}
+.service-post article.elementor-post.elementor-grid-item a.elementor-post__read-more:before{
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+.service-post .elementor-grid article.elementor-post.elementor-grid-item:nth-child(7), .service-post .elementor-grid article.elementor-post.elementor-grid-item:nth-child(8) {
+    width: calc(50% - 40px);
+}
+.ib-box .elementor-icon-box-wrapper {
+    align-items: center;
+}
+.ib-box .elementor-icon-box-wrapper .elementor-icon-box-icon {
+    height: 30px;
+}
+.testimonial-wrap .elementor-main-swiper .swiper-slide {
+    opacity: 0;
+    transition: opacity 0.7s ease-in-out; /* Adjust the duration as needed */
+}
+
+.testimonial-wrap .elementor-main-swiper .swiper-slide-active {
+    opacity: 1;
+}
+.contact-form button.forminator-button-submit:hover {
+    background: #fff !important;
+    color: #000 !important;
+}
+.more-btn a.elementor-button:hover{
+filter: invert(77%) sepia(48%) saturate(241%) hue-rotate(134deg) brightness(99%) contrast(90%);
+}
+.testimonial-wrap .elementor-testimonial__image img {
+    width: 110px !important;
+    height: 18px !important;
+    border-radius: 0 !important;
+}
+.recent-post-box h3.elementor-post__title {
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    line-clamp: 2;
+    -webkit-box-orient: vertical;
+}
+span.select2-results ul.select2-results__options li.select2-results__option:hover{
+    background-color: #000 !important;
+}
+.footer-logo .elementor-widget-wrap.elementor-element-populated {
+    flex-wrap: nowrap;
+}
+/*---responsive css start---*/
+@media (max-width: 1280px) and (min-width: 1112px){
+    .banners .elementor-widget-wrap.elementor-element-populated {
+    padding-top: 150px !important;
+}
+.widget-col > .elementor-widget-wrap.elementor-element-populated {
+    margin-top: -305px !important;
+}
+.banners h1.elementor-heading-title.elementor-size-default {
+    font-size: 70px !important;
+    line-height: 1em;
+}
+.banner-text.elementor-widget.elementor-widget-text-editor {
+    font-size: 20px !important;
+    line-height: 1.3em !important;
+}
+.banners > .elementor-container {
+    min-height: 100vh !important;
+}
+.counter-boxes {
+    margin-top: 50px !important;
+}
+}
+@media (max-width: 1024px){
+.service-post article.elementor-post.elementor-grid-item {
+    width: calc(50% - 20px) !important;
+}
+}
+@media (max-width: 991px){
+    .form-wrap > .elementor-container.elementor-column-gap-default {
+    max-width: 100% !important;
+}
+.contact-form .forminator-button-submit {
+    width: fit-content !important;
+}
+}
+@media (min-width: 768px){
+    .banner-section {
+    max-height: 1082px;
+    overflow: hidden;
+}
+}
+@media (max-width: 767px){
+    .counter-boxes .elementor-container.elementor-column-gap-default .elementor-column.elementor-col-25 {
+    width: 50%;
+}
+.counter-boxes .elementor-widget-wrap.elementor-element-populated {
+    flex-direction: column;
+    grid-row-gap: 5px;
+}
+.service-post article.elementor-post.elementor-grid-item {
+    width: 100% !important;
+}
+
+.counter-boxes {
+    max-width: 320px;
+    margin-left: auto;
+    margin-right: auto;
+}
+.counter-boxes .elementor-counter-title {
+    text-align: center;
+}
+
+}
+@media (max-width: 375px){
+    .widget-col > .elementor-widget-wrap.elementor-element-populated {
+    margin-top: -270px !important;
+}
+
+}
+@media (max-width: 330px){
+    .page-id-219 h1.elementor-heading-title.elementor-size-default {
+    font-size: 40px !important;
+}
+.search-box input {    
+    font-size: 13px;    
+}
+.counter-boxes {    
+    margin-bottom: -233px !important;
+}
+.widget-col > .elementor-widget-wrap.elementor-element-populated {
+    margin-top: -255px !important;
+}
+}
